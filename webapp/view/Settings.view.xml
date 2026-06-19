@@ -1,0 +1,14 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Settings">
+
+        <content>
+
+            <Text text="Settings"/>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

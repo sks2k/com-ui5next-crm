@@ -1,4 +1,4 @@
-<mvc:View controllerName="com.ui5next.crm.controller.Main" displayBlock="true"
+<mvc:View controllerName="com.ui5next.crm.controller.Dashboard" displayBlock="true"
 	xmlns="sap.m"
 	xmlns:mvc="sap.ui.core.mvc"
 	xmlns:core="sap.ui.core" core:require="{

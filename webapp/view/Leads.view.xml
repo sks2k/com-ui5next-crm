@@ -1,0 +1,14 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Leads">
+
+        <content>
+
+            <Text text="Lead Management"/>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

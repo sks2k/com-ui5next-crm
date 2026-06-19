@@ -1,6 +1,5 @@
 {
 	"_version": "1.12.0",
-
 	"sap.app": {
 		"id": "com.ui5next.crm",
 		"type": "application",
@@ -15,7 +14,6 @@
 			"version": "1.1.0"
 		}
 	},
-
 	"sap.ui": {
 		"technology": "UI5",
 		"icons": {},
@@ -25,14 +23,12 @@
 			"phone": true
 		}
 	},
-
 	"sap.ui5": {
 		"rootView": {
 			"viewName": "com.ui5next.crm.view.App",
 			"type": "XML",
 			"id": "app"
 		},
-
 		"dependencies": {
 			"minUI5Version": "1.149.0",
 			"libs": {
@@ -40,26 +36,25 @@
 				"sap.m": {}
 			}
 		},
-
 		"handleValidation": true,
-
 		"contentDensities": {
 			"compact": true,
 			"cozy": true
 		},
-
 		"models": {
 			"i18n": {
 				"type": "sap.ui.model.resource.ResourceModel",
 				"settings": {
 					"bundleName": "com.ui5next.crm.i18n.i18n",
-					"supportedLocales": ["en", "de"],
+					"supportedLocales": [
+						"en",
+						"de"
+					],
 					"fallbackLocale": "en",
 					"async": true
 				}
 			}
 		},
-
 		"routing": {
 			"config": {
 				"routerClass": "sap.m.routing.Router",
@@ -71,14 +66,32 @@
 			"routes": [
 				{
 					"pattern": "",
-					"name": "main",
-					"target": "main"
+					"name": "dashboard",
+					"target": "dashboard"
+				},
+				{
+					"name": "leads",
+					"pattern": "leads",
+					"target": "leads"
+				},
+				{
+					"name": "settings",
+					"pattern": "settings",
+					"target": "settings"
 				}
 			],
 			"targets": {
-				"main": {
-					"viewId": "main",
-					"viewName": "Main"
+				"dashboard": {
+					"viewId": "dashboard",
+					"viewName": "Dashboard"
+				},
+				"leads": {
+					"viewId": "leads",
+					"viewName": "Leads"
+				},
+				"settings": {
+					"viewId": "settings",
+					"viewName": "Settings"
 				}
 			}
 		}
