@@ -1,0 +1,25 @@
+{
+    "leads": [
+        {
+            "id": 1,
+            "companyName": "Microsoft",
+            "contactName": "Satya Nadella",
+            "email": "satya@microsoft.com",
+            "status": "Qualified"
+        },
+        {
+            "id": 2,
+            "companyName": "SAP",
+            "contactName": "Christian Klein",
+            "email": "christian@sap.com",
+            "status": "Contacted"
+        },
+        {
+            "id": 3,
+            "companyName": "IBM",
+            "contactName": "Arvind Krishna",
+            "email": "arvind@ibm.com",
+            "status": "New"
+        }
+    ]
+}

@@ -13,8 +13,12 @@ sap.ui.define(["sap/ui/core/UIComponent", "sap/ui/Device", "./model/models"], fu
 			// create the device model
 			this.setModel(models.createDeviceModel(), "device");
 
+			//create the lead model 
+			this.setModel(models.createLeadModel(), "lead");
+
 			// create the views based on the url/hash
 			this.getRouter().initialize();
+
 		},
 		/**
 		 * This method can be called to determine whether the sapUiSizeCompact or sapUiSizeCozy
